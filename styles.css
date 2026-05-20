@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    line-height: 2;
+}
+
+/* Header */
+.header {
+    background: #3f3c3c;
+    color: #FFF
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.header__logo {
+    font-size: 1.5rem;
+}
+
+.header__checkbox {
+    display: none;
+}
+
+.header__hamburguer {
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: none;
+}
+
+.nav__list {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+}
+
+.nav__link {
+    text-decoration: none;
+    color: #FFF;
+}
+
+.nav__link:hover {
+    text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+    height: 40vh;
+    background: #b2acac;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 2rem;
+}
+
+/* personajes */
+.characters {
+    padding: 1.5rem;
+}
+
+.characters__grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.card{
+    border: 1px solid gray;
+    padding: 1rem;
+}
+
+.card__image {
+    width: 100%;
+}
+
+/* clanes */
+.clan{
+    padding: 1.5rem;
+}
+
+.clan__flex {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.clan__item {
+    border: 2px solid gray;
+    border-radius: 5px;
+    padding: 0.5rem;
+}
+/* footer */
+.footer {
+    background: #3f3c3c;
+    color: #FFF;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* responsive */
+@media (max-width: 1000px){
+    .characters__grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header__hamburguer{
+        display: block;
+    }
+
+    .nav{
+        position: absolute;
+        top: 4rem;
+        right: 0;
+        background: #3f3c3c;
+        width: 40vw;
+        flex-direction: column;
+        display: none;
+    }
+
+    .nav__list {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    #menu:checked + .header__hamburguer + .nav{
+        display: flex;
+    }
+}
+
+@media (max-width: 550px){
+    .characters__grid{
+        grid-template-columns: 1fr;
+    }
+}

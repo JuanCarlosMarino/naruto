@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naruto Wiki</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <header class="header" id="init">
+        <div class="header__container">
+            <h1 class="header__logo">Naruto Wiki</h1>
+
+            <input type="checkbox" id="menu" class="header__checkbox">
+            <label for="menu" class="header__hamburguer">&#9776;</label>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#init" class="nav__link">Inicio</a></li>
+                    <li class="nav__item"><a href="#characters" class="nav__link">Personajes</a></li>
+                    <li class="nav__item"><a href="#clan" class="nav__link">Clanes</a></li>
+                    <li class="nav__item"><a href="#footer" class="nav__link">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <h2 class="hero__title">Wiki de personajes de Naruto</h2>
+            <p>Conoce todos los detalles de los personajes principales del mundo de Naruto!</p>
+        </section>
+
+        <section class="characters" id="characters">
+            <h2 class="characters__title">Personajes</h2>
+
+            <div class="characters__grid">
+                <article class="card">
+                    <img src="https://static.wikia.nocookie.net/naruto/images/a/a2/Naruto_Uzumaki_Parte_II_Anime.png/revision/latest?cb=20161013194453&path-prefix=es" alt="Naruto" class="card__image">
+                    <h3 class="card__title">Naruto Uzumaki</h3>
+                    <p class="card__data">Rango: Hokage / Aldea: Konoha</p>
+                    <p class="card__description">Ninja de Konoha que siempre quiso ser Hokage</p>
+                </article>
+                <article class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSZItsfwhsX-3NFLC13BxIoH59wA1pFKuZ-g&s" alt="Sasuke" class="card__image">
+                    <h3 class="card__title">Sasuke Uchiha</h3>
+                    <p class="card__data">Rango: Renegado / Aldea: Konoha</p>
+                    <p class="card__description">El Hokage de las sombras que nadie quiere</p>
+                </article>
+                <article class="card">
+                    <img src="https://i0.wp.com/codigoespagueti.com/wp-content/uploads/2024/05/imagen_2024-05-06_143612549.jpg" alt="Sakura" class="card__image">
+                    <h3 class="card__title">Sakura Haruno</h3>
+                    <p class="card__data">Rango: Jounin, Ninja Médico / Aldea: Konoha</p>
+                    <p class="card__description">La segunda mejor ninja médico de la aldea</p>
+                </article>
+                <article class="card">
+                    <img src="https://i0.wp.com/codigoespagueti.com/wp-content/uploads/2024/05/imagen_2024-05-21_175519895.jpg" alt="Kakashi" class="card__image">
+                    <h3 class="card__title">Kakashi Hatake</h3>
+                    <p class="card__data">Rango: Hokage retirado / Aldea: Konoha</p>
+                    <p class="card__description">Ninja de los mil jutsus</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="clan" id="clan">
+            <h2 class="clan__title">Clanes</h2>
+            <div class="clan__flex">
+                <div class="clan__item">Uchiha</div>
+                <div class="clan__item">Akatsuki</div>
+                <div class="clan__item">Hyuga</div>
+                <div class="clan__item">Uzumaki</div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="footer">
+        <p class="footer__info">Proyecto en honor a Randolh - Naruto Wiki</p>
+    </footer>
+</body>
+</html>
